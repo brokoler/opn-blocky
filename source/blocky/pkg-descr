@@ -1,0 +1,9 @@
+Blocky DNS plugin for OPNsense
+Auto-built by autobuilder.sh from the latest upstream release:
+https://github.com/0xERR0R/blocky
+
+GUI integration (Services > Blocky DNS > General) originally adapted from
+https://github.com/gspannu/OPN-Plugins-Source (dns/blocky), reused with thanks.
+
+The package is rebuilt automatically every time autobuilder.sh runs, and
+always tracks whatever the latest tagged release of Blocky is at that time.
