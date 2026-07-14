@@ -11,7 +11,7 @@ new version, and publishes it here as soon as it's available.
 ## Installing on your OPNsense router
 
 ```
-fetch -o /usr/local/etc/pkg/repos/blocky-repo.conf https://raw.githubusercontent.com/<YOUR_USERNAME>/<YOUR_REPO>/main/blocky-repo.conf
+fetch -o /usr/local/etc/pkg/repos/blocky-repo.conf https://raw.githubusercontent.com/brokoler/opn-blocky/main/blocky-repo.conf
 pkg update -f
 pkg install os-blocky
 ```
